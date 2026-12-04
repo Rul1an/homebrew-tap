@@ -10,23 +10,23 @@ class Assay < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Rul1an/assay/releases/download/v8.1.1/assay-v8.1.1-aarch64-apple-darwin.tar.gz"
-      sha256 "5a4a3b40b63b3ff8be4962d7642c75541f260dabb8313e9c831df2419b44429a"
+      url "https://github.com/Rul1an/assay/releases/download/v8.2.0/assay-v8.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "aa151733ad702fd53015b8114d97bbc08e72754252530b8080b3c4707ab8f27a"
     end
     on_intel do
-      url "https://github.com/Rul1an/assay/releases/download/v8.1.1/assay-v8.1.1-x86_64-apple-darwin.tar.gz"
-      sha256 "e27e53b5d559e1d4b415bf7d5b197b976b22f2cf92f93208cd5d676ede51390c"
+      url "https://github.com/Rul1an/assay/releases/download/v8.2.0/assay-v8.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "e1d9483808e159e17cbc71f14713e049248101470c3990a4dac806e6fb8c8251"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Rul1an/assay/releases/download/v8.1.1/assay-v8.1.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a285539ded1ba14497cb03e268c5495ee4dd4d22868454cc4708f25bc528904a"
+      url "https://github.com/Rul1an/assay/releases/download/v8.2.0/assay-v8.2.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "bf5870e70a88998c4fc5d07ab28a2f990df3959f89ba501619ebaeff75e755b3"
     end
     on_intel do
-      url "https://github.com/Rul1an/assay/releases/download/v8.1.1/assay-v8.1.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "37f57c24f443c95f803cc3dca2a17d0cbf815ace05f7657ce2b78bbe065f44f6"
+      url "https://github.com/Rul1an/assay/releases/download/v8.2.0/assay-v8.2.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ab635149fc45d5f122fd4ae35a307a1fa270ea735b7f49ffd62f0a86e194ac73"
     end
   end
 
