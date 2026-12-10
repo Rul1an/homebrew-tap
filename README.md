@@ -1,6 +1,6 @@
 # Rul1an/homebrew-tap
 
-Homebrew formulae for [Assay](https://github.com/Rul1an/assay), a policy-as-code gate for MCP agent tool calls with verifiable evidence.
+Homebrew formulae for [Assay](https://github.com/Rul1an/assay): check MCP tool calls against a policy and review the decisions offline.
 
 ```sh
 brew install Rul1an/tap/assay
