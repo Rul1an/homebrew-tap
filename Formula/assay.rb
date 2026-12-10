@@ -1,5 +1,5 @@
 class Assay < Formula
-  desc "Policy-as-code gate for MCP agent tool calls with verifiable evidence"
+  desc "Check MCP tool calls against a policy and review the decisions offline"
   homepage "https://github.com/Rul1an/assay"
   license "MIT"
 
